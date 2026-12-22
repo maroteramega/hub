@@ -1,0 +1,25 @@
+{
+  "id": "/hub/",
+  "name": "عمرو محمد — معرض المواقع",
+  "short_name": "مواقع عمرو",
+  "description": "كل مواقع عمرو محمد في تطبيق واحد: متاجر ومطاعم وعيادات ومدرسين وخدمات — بضغطة واحدة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./?src=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#05060b",
+  "theme_color": "#05060b",
+  "categories": ["portfolio", "business", "design"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "كل المواقع", "short_name": "المواقع", "url": "./#all", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "استعراض 3D", "short_name": "3D", "url": "./#show3d", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
