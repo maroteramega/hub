@@ -1,5 +1,5 @@
 /* عمرو محمد — معرض المواقع · service worker */
-const VERSION = 'hub-pwa-v1';
+const VERSION = 'hub-pwa-v2';
 const CORE = [
   './',
   './index.html',
